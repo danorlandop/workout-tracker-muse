@@ -46,3 +46,5 @@ The migrations seed a generic Push / Pull / Leg routine with a few
 invented sample benchmarks and goal targets so the UI has something to
 show on first run — edit the seed inserts in `drizzle/0002…` and
 `drizzle/0005…`, or delete them and build your own split in the UI.
+
+Workflow video: [docs/workout-workflow.mp4](docs/workout-workflow.mp4) — how workouts are managed by chat.
